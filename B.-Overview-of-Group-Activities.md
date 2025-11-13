@@ -1,70 +1,42 @@
-TO DO
-
 # Meeting Log
 
-_**Continuous Updates**_
+Meeting 09.10.2025
+Participants: Špiljar Filip, Górka Wiktor, Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+During meeting technologies that will be used in project were agreed; thats is Nuxt framework (Vue.js) for frontend and FastAPI (Python) for backend.
+Team was divided into smaller groups responsible for backend, frontend and fullstack.
+Frontend: Špiljar Filip, Górka Wiktor
+Backend: Malak Kacper, Iliadis Theodoros
+Fullstack: Witucki Krzysztof
 
-This section should be regularly updated with the meeting log/weekly activity report based on the provided template.
-The goal is to present a brief description of key meetings, **decisions made** , and assignments from weekly meetings.
+Meeting 10.10.2025
+Participants: Górka Wiktor, Malak Kacper, Witucki Krzysztof
+Dicusson about and making database schema and requirements analysys
 
-1st Meeting
-* Date: In this format: October 15, 2021
-* Attendees: I.LastName, I.LastName
-* Meeting Topics:
-> * Description of the first topic, e.g.:
->> * BAD: Communication method not agreed upon
->> * BETTER: Discord group established for all members and the teaching assistant
-> * Description of the second topic
-> * Link to the issue (short link, e.g., #22 see [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls))
-2nd Meeting
-* Date: In this format: October 15, 2021
-* Attendees: I.LastName, I.LastName
-* Meeting Topics:
-> * Description of the first topic
-> * Description of the second topic
-# Work Plan
-> Table/Gantt/Kanban View
-> * Display a time plan for key activities (weekly granularity)
-> * Include acronyms of the team members involved
-> TODO: Example
+Meeting 15.10.2025
+Participants: Špiljar Filip, Górka Wiktor, Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+During meeting specific tasks were given to each member to start research and coding
+Špiljar Filip: Create profile page view
+Górka Wiktor: Create login/register view
+Malak Kacper: Implement activities db schema on backend
+Witucki Krzysztof: Create dashboard view
+Iliadis Theodoros: Implement OAuth 2.0
 
-# Activity Table
-_**Continuous Updates**_
+Meeting 25.10.2025
+Participants: Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+During meeting we disscused OAuth 2.0 implementation
 
-Note: Contributions to activities should be listed in hours per group member per activity. It is necessary to indicate how many hours each person invested in a specific component. You can format this as a table or provide it individually for each person.
+Meeting 30.10.2025
+Participants: Špiljar Filip, Górka Wiktor, Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+Discussion about progress made in the project and  future work
 
-* Project Management
-* Description of Project Task
-* Functional Requirements
-* Description of Individual Patterns
-* Pattern Diagrams
-* Sequence Diagrams
-* Description of Other Requirements
-* System Architecture and Design
-* Database
-* Class Diagram
-* State Diagram
-* Activity Diagram
-* Component Diagram
-* Technologies and Tools Used
-* Testing of Software Solution
-* Deployment Diagram
-* Deployment Instructions
-* Meeting Log
-* Conclusion and Future Work
-* References
-* Additional Tasks as Divided Among the Team
-* e.g., Development of the Home Page
-* Creation of the Database
-* Database Integration
-* Presentation Preparation
+Meeting 02.11.2025
+Participants: Špiljar Filip, Górka Wiktor, Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+Assignment of tasks in the creation of documentation
 
+Meeting 05.11.2025
+Participants: Witucki Krzysztof, Iliadis Theodoros
+Dicussion about hashing method for storing users' passwords
 
-# Change Overview Diagram
-Transfer the change overview diagram for project files into this section. At the end of the project, the *generated graphs from GitHub* should be included in this chapter of the documentation.
-These diagrams for your project can be downloaded from the GitHub page, under the "Repository" menu, by clicking on "Contributors."
-
-# Key Challenges and Solutions
-* Conclusion
-* Description of Challenges: The main challenges encountered during the project (e.g., delays in development, technical issues).
-* Solutions: The approach used to resolve the challenges, as well as the lessons learned that contributed to the team's progress.
+Meeting 12.11.2025
+Participants: Malak Kacper, Witucki Krzysztof, Iliadis Theodoros
+Discussion about way of deploying the app
